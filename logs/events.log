@@ -1,0 +1,118 @@
+2025-11-22 19:06:48,052 INFO Transcribing audio/sample.wav
+2025-11-22 19:06:48,059 INFO Asking Gemini for intent
+2025-11-22 19:06:48,658 ERROR Gemini call failed
+Traceback (most recent call last):
+  File "C:\Users\Rohak\Documents\Gen-AI Course\voice-workflow-agent\agent_core\intent_agent.py", line 26, in ask_gemini
+    resp.raise_for_status()
+  File "C:\Users\Rohak\.virtualenvs\Ai_Chatbot-V1HuQUbj\Lib\site-packages\requests\models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 404 Client Error: Not Found for url: https://api.google.com/gemini/complete
+2025-11-22 19:06:48,696 INFO Asking Gemini for intent
+2025-11-22 19:06:49,278 ERROR Gemini call failed
+Traceback (most recent call last):
+  File "C:\Users\Rohak\Documents\Gen-AI Course\voice-workflow-agent\agent_core\intent_agent.py", line 26, in ask_gemini
+    resp.raise_for_status()
+  File "C:\Users\Rohak\.virtualenvs\Ai_Chatbot-V1HuQUbj\Lib\site-packages\requests\models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 404 Client Error: Not Found for url: https://api.google.com/gemini/complete
+2025-11-22 19:07:23,085 INFO Transcribing audio/sample.wav
+2025-11-22 19:07:23,085 INFO Asking Gemini for intent
+2025-11-22 19:07:23,682 ERROR Gemini call failed
+Traceback (most recent call last):
+  File "C:\Users\Rohak\Documents\Gen-AI Course\voice-workflow-agent\agent_core\intent_agent.py", line 26, in ask_gemini
+    resp.raise_for_status()
+  File "C:\Users\Rohak\.virtualenvs\Ai_Chatbot-V1HuQUbj\Lib\site-packages\requests\models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 404 Client Error: Not Found for url: https://api.google.com/gemini/complete
+2025-11-22 19:07:23,687 INFO Asking Gemini for intent
+2025-11-22 19:07:24,191 ERROR Gemini call failed
+Traceback (most recent call last):
+  File "C:\Users\Rohak\Documents\Gen-AI Course\voice-workflow-agent\agent_core\intent_agent.py", line 26, in ask_gemini
+    resp.raise_for_status()
+  File "C:\Users\Rohak\.virtualenvs\Ai_Chatbot-V1HuQUbj\Lib\site-packages\requests\models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 404 Client Error: Not Found for url: https://api.google.com/gemini/complete
+2025-11-22 19:07:24,215 INFO file_cache is only supported with oauth2client<4.0.0
+2025-11-22 19:09:29,783 INFO Transcribing audio/sample.wav
+2025-11-22 19:09:29,783 INFO Asking Gemini for intent
+2025-11-22 19:09:30,306 ERROR Gemini call failed
+Traceback (most recent call last):
+  File "C:\Users\Rohak\Documents\Gen-AI Course\voice-workflow-agent\agent_core\intent_agent.py", line 26, in ask_gemini
+    resp.raise_for_status()
+  File "C:\Users\Rohak\.virtualenvs\Ai_Chatbot-V1HuQUbj\Lib\site-packages\requests\models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 404 Client Error: Not Found for url: https://api.google.com/gemini/complete
+2025-11-22 19:09:30,312 INFO Asking Gemini for intent
+2025-11-22 19:09:30,798 ERROR Gemini call failed
+Traceback (most recent call last):
+  File "C:\Users\Rohak\Documents\Gen-AI Course\voice-workflow-agent\agent_core\intent_agent.py", line 26, in ask_gemini
+    resp.raise_for_status()
+  File "C:\Users\Rohak\.virtualenvs\Ai_Chatbot-V1HuQUbj\Lib\site-packages\requests\models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 404 Client Error: Not Found for url: https://api.google.com/gemini/complete
+2025-11-22 19:09:30,806 INFO file_cache is only supported with oauth2client<4.0.0
+2025-11-22 19:09:31,969 INFO Created calendar event idmdkcoebtlfnrm20hs82ekl9g
+2025-11-22 19:09:31,978 INFO Appended memory chunk
+2025-11-22 19:14:12,817 INFO Transcribing audio/sample.wav
+2025-11-22 19:14:12,818 INFO Asking Gemini for intent
+2025-11-22 19:14:15,131 ERROR Gemini call failed
+Traceback (most recent call last):
+  File "C:\Users\Rohak\Documents\Gen-AI Course\voice-workflow-agent\agent_core\intent_agent.py", line 28, in ask_gemini
+    resp.raise_for_status()
+  File "C:\Users\Rohak\.virtualenvs\Ai_Chatbot-V1HuQUbj\Lib\site-packages\requests\models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash-latest:generateContent?key=AIzaSyBY8AODMfwFoc00LS_qM6_kMdRrgIUAIiI
+2025-11-22 19:14:15,133 WARNING Gemini did not return JSON. Falling back.
+2025-11-22 19:14:15,134 INFO Asking Gemini for intent
+2025-11-22 19:14:16,256 ERROR Gemini call failed
+Traceback (most recent call last):
+  File "C:\Users\Rohak\Documents\Gen-AI Course\voice-workflow-agent\agent_core\intent_agent.py", line 28, in ask_gemini
+    resp.raise_for_status()
+  File "C:\Users\Rohak\.virtualenvs\Ai_Chatbot-V1HuQUbj\Lib\site-packages\requests\models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash-latest:generateContent?key=AIzaSyBY8AODMfwFoc00LS_qM6_kMdRrgIUAIiI
+2025-11-22 19:14:16,266 INFO file_cache is only supported with oauth2client<4.0.0
+2025-11-22 19:14:18,598 INFO Created calendar event c2p6gp7bsc13ujfeb6p595dcjk
+2025-11-22 19:14:18,600 INFO Appended memory chunk
+2025-11-22 19:19:15,662 INFO Transcribing audio/sample.wav
+2025-11-22 19:19:15,662 INFO Asking Gemini for intent
+2025-11-22 19:19:16,473 ERROR Gemini call failed
+Traceback (most recent call last):
+  File "C:\Users\Rohak\Documents\Gen-AI Course\voice-workflow-agent\agent_core\intent_agent.py", line 28, in ask_gemini
+    resp.raise_for_status()
+  File "C:\Users\Rohak\.virtualenvs\Ai_Chatbot-V1HuQUbj\Lib\site-packages\requests\models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash-latest:generateContent?key=AIzaSyBY8AODMfwFoc00LS_qM6_kMdRrgIUAIiI
+2025-11-22 19:19:16,477 WARNING Gemini failed to return proper JSON. Using fallback rules.
+2025-11-22 19:19:16,478 INFO Asking Gemini for intent
+2025-11-22 19:19:17,657 ERROR Gemini call failed
+Traceback (most recent call last):
+  File "C:\Users\Rohak\Documents\Gen-AI Course\voice-workflow-agent\agent_core\intent_agent.py", line 28, in ask_gemini
+    resp.raise_for_status()
+  File "C:\Users\Rohak\.virtualenvs\Ai_Chatbot-V1HuQUbj\Lib\site-packages\requests\models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash-latest:generateContent?key=AIzaSyBY8AODMfwFoc00LS_qM6_kMdRrgIUAIiI
+2025-11-22 19:19:17,667 INFO file_cache is only supported with oauth2client<4.0.0
+2025-11-22 19:19:18,807 INFO Created calendar event 3qdblurot58qvi94rtn22rp3c8
+2025-11-22 19:19:18,808 INFO Appended memory chunk
+2025-11-22 19:21:28,029 INFO Transcribing audio/sample.wav
+2025-11-22 19:21:28,029 INFO Asking Gemini for intent
+2025-11-22 19:21:28,657 ERROR Gemini call failed
+Traceback (most recent call last):
+  File "C:\Users\Rohak\Documents\Gen-AI Course\voice-workflow-agent\agent_core\intent_agent.py", line 28, in ask_gemini
+    resp.raise_for_status()
+  File "C:\Users\Rohak\.virtualenvs\Ai_Chatbot-V1HuQUbj\Lib\site-packages\requests\models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash-latest:generateContent?key=AIzaSyBY8AODMfwFoc00LS_qM6_kMdRrgIUAIiI
+2025-11-22 19:21:28,661 WARNING Gemini did not return JSON. Falling back.
+2025-11-22 19:21:28,663 INFO Asking Gemini for intent
+2025-11-22 19:21:29,338 ERROR Gemini call failed
+Traceback (most recent call last):
+  File "C:\Users\Rohak\Documents\Gen-AI Course\voice-workflow-agent\agent_core\intent_agent.py", line 28, in ask_gemini
+    resp.raise_for_status()
+  File "C:\Users\Rohak\.virtualenvs\Ai_Chatbot-V1HuQUbj\Lib\site-packages\requests\models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash-latest:generateContent?key=AIzaSyBY8AODMfwFoc00LS_qM6_kMdRrgIUAIiI
+2025-11-22 19:21:29,345 INFO file_cache is only supported with oauth2client<4.0.0
+2025-11-22 19:21:30,657 INFO Created calendar event n0dal3d4mkg9u4e15vjn72gg20
+2025-11-22 19:21:30,659 INFO Appended memory chunk

@@ -1,21 +1,23 @@
 # 🎙️ Voice Workflow Agent
-An AI-powered voice assistant that can schedule calendar events, send emails, search the web, and summarize content using LLM tools.
-## ⭐ Overview
+The Voice Workflow Agent is an intelligent multi-agent system powered by LLMs that allows users to perform everyday productivity tasks — such as sending emails, scheduling meetings, and searching the web — using natural voice commands.
 
-Voice Workflow Agent is a modular voice-driven automation system built using:
+Instead of manually opening Gmail or Google Calendar, the agent listens to the user’s audio input, transcribes it, interprets the user’s intent (e.g., “schedule meeting tomorrow at 10 AM with Ravi”), and executes the appropriate action using Google APIs.
 
-Python
+This project demonstrates a full real-world AI assistant pipeline:
 
-Google Calendar API
+🔊 Voice → Text transcription
 
-Google Gmail API
+🧠 LLM-based intent extraction
 
-Large Language Models (LLMs)
+📅 Google Calendar event automation
 
-Custom Tools (Calendar Tool, Email Tool, Search Tool, Summary Tool)
+✉️ Gmail email automation
 
-The agent converts voice → text → intent → action and performs tasks such as scheduling meetings or sending emails automatically.
+⚙️ Multi-agent orchestration
 
+🌐 Tool-based actions (calendar, email, search, summarization)
+
+It is designed as a clean, modular, extensible architecture ideal for learning or building production-ready AI agents.
 ## 🎯 Features
 ✓ Voice-Based Intent Parsing
 
@@ -72,6 +74,8 @@ voice-workflow-agent/
 └── requirements.txt
 ```
 ## 🧠 Architecture Diagram
+
+
 ```
       🎤 Voice Input
              |
@@ -124,7 +128,98 @@ GOOGLE_CLIENT_ID=your_client_id
 GOOGLE_CLIENT_SECRET=your_client_secret
 OPENAI_API_KEY=your_api_key
 ```
-5️⃣ Run the App
+What each variable means:
+
+GOOGLE_CLIENT_SECRET → The OAuth2 credentials downloaded from Google Cloud.
+
+GOOGLE_TOKEN_FILE → The file where the project stores your refreshed OAuth token after first login.
+
+OPENAI_API_KEY → Your OpenAI or Gemini API key (depending on which model you use).
+
+5️⃣ Enable Required Google APIs
+
+Go to:
+👉 https://console.cloud.google.com/apis/library
+
+Enable:
+
+✔ Google Calendar API
+
+✔ Gmail API
+
+6️⃣ Download OAuth Credentials (VERY IMPORTANT)
+
+Go to:
+👉 Google Cloud Console → Credentials → Create Credentials → OAuth Client ID
+
+If it asks to configure a Consent Screen, select:
+
+User Type → External
+
+App Name → Anything (e.g., Voice Agent)
+
+Developer Email → your email
+
+Then:
+
+Create OAuth Client ID:
+
+Application Type → Desktop App
+
+Download the JSON → rename it to credentials.json
+
+Place it in the root folder of your project.
+```
+voice-workflow-agent/
+    credentials.json  ← must be here
+```
+7️⃣ First-Time Authentication (Generates token.json)
 ```
 python main.py
 ```
+On first run:
+
+It opens a browser window.
+
+You log in with your Google account.
+
+Google returns a token → saved as token.json automatically.
+
+This file is what allows your agent to send emails & create events without re-authenticating every time.
+
+## 📌 What Are credentials.json and token.json?
+| File                 | Purpose                                                                 |
+| -------------------- | ----------------------------------------------------------------------- |
+| **credentials.json** | OAuth client secrets downloaded from Google Cloud                       |
+| **token.json**       | Automatically generated file storing your OAuth access + refresh tokens |
+
+
+<img width="1163" height="647" alt="image" src="https://github.com/user-attachments/assets/8710b6c0-9ce0-47a8-9bb6-e25042adf09c" />
+
+## 🚀 Future Improvements
+🔹 1. Better Natural-Language Understanding
+
+Fix incorrect date/time parsing (your current improvement task).
+
+🔹 2. Add Voice Output (Text-to-Speech)
+
+Speak back the confirmation.
+
+🔹 3. Add More Smart Tools
+
+WhatsApp automation
+
+Weather queries
+
+Reminders
+
+Note-taking
+
+🔹 4. Webhook Mode
+
+Convert this into a real-time voice assistant API.
+
+## 🙌 Contribution
+
+Pull requests and feature suggestions are welcome!
+

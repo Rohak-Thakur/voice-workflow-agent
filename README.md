@@ -1,4 +1,4 @@
-# 🎙️ Voice Workflow Agent
+# 🎙️ EchoFlow (Voice Workflow Agent)
 The Voice Workflow Agent is an intelligent multi-agent system powered by LLMs that allows users to perform everyday productivity tasks — such as sending emails, scheduling meetings, and searching the web — using natural voice commands.
 
 Instead of manually opening Gmail or Google Calendar, the agent listens to the user’s audio input, transcribes it, interprets the user’s intent (e.g., “schedule meeting tomorrow at 10 AM with Ravi”), and executes the appropriate action using Google APIs.
